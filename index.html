@@ -1,0 +1,1395 @@
+<!-- 本文件包含AI生成内容 -->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>营养结构：食物链与食物网 · 高中生物讲义</title>
+<meta name="description" content="高中生物学「生态系统」专题讲义：食物链、食物网、营养级、生物富集与生态金字塔的系统讲解，含方法建模与易错辨析。">
+<meta name="ai-disclosure" content="本文件包含AI生成内容">
+<meta name="author" content="Benjiamin">
+<meta name="copyright" content="© 2026 Benjiamin. 仅限非商业教学使用。">
+<link rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">
+<meta name="theme-color" content="#0e3a29">
+<meta property="og:type" content="article">
+<meta property="og:title" content="营养结构：食物链与食物网 · 高中生物讲义">
+<meta property="og:description" content="营养结构 · 食物链 · 食物网 · 营养级 · 生物富集 · 生态金字塔：一节讲透，含方法建模与易错辨析。">
+<meta property="og:locale" content="zh_CN">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f5c42'/%3E%3Cpath d='M8 21 L14 15 L20 19 L25 11' stroke='%23f6f4ee' stroke-width='2.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#16231c;
+  --ink2:#33483a;
+  --muted:#6b7d70;
+  --paper:#f6f4ee;
+  --card:#fffdf9;
+  --green:#1f5c42;
+  --green-deep:#0e3a29;
+  --green-soft:#e7f0e9;
+  --green-line:#cddfd3;
+  --amber:#a8762a;
+  --amber-soft:#f8efdd;
+  --red:#a03a2e;
+  --red-soft:#f9e9e6;
+  --blue:#2a5b78;
+  --blue-soft:#e8f0f5;
+  --radius:14px;
+  --serif:"Noto Serif SC","Source Han Serif SC","Songti SC",STSong,"SimSun",serif;
+  --sans:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,-apple-system,sans-serif;
+  --mono:"SFMono-Regular",Consolas,"Liberation Mono",monospace;
+  --shadow:0 1px 2px rgba(22,35,28,.05),0 10px 26px -16px rgba(22,35,28,.35);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--sans);font-size:16px;line-height:1.85;
+  -webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(circle at 12% 0%,rgba(31,92,66,.06),transparent 42%),
+                   radial-gradient(circle at 92% 8%,rgba(168,118,42,.05),transparent 38%);
+}
+h1,h2,h3,h4{font-family:var(--serif);line-height:1.4;color:var(--green-deep);margin:0}
+p{margin:.75em 0}
+a{color:var(--green)}
+strong{color:var(--green-deep);font-weight:700}
+em{font-style:normal;background:linear-gradient(transparent 62%,#f6e2b8 62%);padding:0 2px}
+
+/* ============ AI 生成内容标识 ============ */
+.ai-notice{
+  display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;
+  padding:9px 18px;background:#f8efdd;border-bottom:1px solid #eddfc3;
+  color:#6d4f1c;font-size:12.5px;line-height:1.6;letter-spacing:.02em;
+}
+.ai-notice .dot{width:7px;height:7px;border-radius:50%;background:#a8762a;flex:0 0 auto}
+.ai-notice strong{color:#7a5318;font-weight:700}
+.ai-notice .sub{color:#8a7346;font-size:12px}
+
+/* ============ 跳转链接（键盘可达） ============ */
+.skip{position:absolute;left:-9999px;top:0;z-index:200;padding:10px 18px;background:var(--green);color:#fff;border-radius:0 0 8px 0;font-size:13.5px;text-decoration:none}
+.skip:focus{left:0}
+
+/* ============ 进度条 ============ */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--green),#7fae8d,var(--amber));z-index:100;transition:width .1s linear}
+
+/* ============ 封面 ============ */
+.hero{
+  position:relative;overflow:hidden;color:#f2f6f1;
+  background:linear-gradient(140deg,#0b2f21 0%,#144731 55%,#1c5b40 100%);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;opacity:.14;
+  background-image:linear-gradient(rgba(255,255,255,.5) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.5) 1px,transparent 1px);
+  background-size:44px 44px;
+  mask-image:radial-gradient(circle at 70% 40%,#000 0%,transparent 78%);
+  -webkit-mask-image:radial-gradient(circle at 70% 40%,#000 0%,transparent 78%);
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;bottom:-160px;width:520px;height:520px;border-radius:50%;
+  background:radial-gradient(circle,rgba(198,160,90,.30),transparent 65%);
+}
+.hero-inner{position:relative;max-width:1180px;margin:0 auto;padding:56px 28px 44px}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:12.5px;letter-spacing:.22em;color:#b9d3c1;text-transform:uppercase}
+.eyebrow .line{width:38px;height:1px;background:#8fb49c}
+.hero h1{color:#fff;font-size:clamp(30px,4.4vw,46px);letter-spacing:.02em;margin:16px 0 10px;font-weight:700}
+.hero h1 small{display:block;font-size:15px;font-family:var(--sans);font-weight:400;letter-spacing:.06em;color:#b6cdbd;margin-top:12px}
+.hero .lead{color:#d6e4d9;font-size:15.5px;max-width:640px;margin-top:18px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chip{font-size:12.5px;padding:5px 13px;border:1px solid rgba(255,255,255,.26);border-radius:999px;color:#dcebe0;background:rgba(255,255,255,.06)}
+
+/* ============ 布局 ============ */
+.layout{max-width:1180px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:236px minmax(0,1fr);gap:54px;align-items:start}
+nav.toc{position:sticky;top:28px;max-height:calc(100vh - 56px);overflow:auto;padding:28px 0 40px;font-size:13.5px}
+nav.toc h5{font-family:var(--sans);font-size:11px;letter-spacing:.18em;color:var(--muted);margin:0 0 14px;font-weight:600}
+nav.toc a{display:block;padding:6px 12px;color:#4b5f52;text-decoration:none;border-left:2px solid transparent;border-radius:0 6px 6px 0;transition:.15s}
+nav.toc a .n{font-family:var(--mono);font-size:11px;color:#9aaaa0;margin-right:8px}
+nav.toc a:hover{background:rgba(31,92,66,.06);color:var(--green)}
+nav.toc a.active{border-left-color:var(--green);background:rgba(31,92,66,.08);color:var(--green-deep);font-weight:600}
+.toc-extra{margin-top:22px;padding:14px;border:1px dashed var(--green-line);border-radius:10px;font-size:12px;color:var(--muted);line-height:1.7;background:rgba(255,255,255,.5)}
+main{padding:44px 0 90px;min-width:0}
+
+/* ============ 章节 ============ */
+section{margin-bottom:54px;scroll-margin-top:24px}
+.sec-head{display:flex;align-items:flex-start;gap:16px;margin-bottom:8px}
+.sec-num{flex:0 0 auto;width:42px;height:42px;border-radius:11px;background:var(--green);color:#fff;font-family:var(--serif);font-size:17px;display:flex;align-items:center;justify-content:center;letter-spacing:.02em;box-shadow:0 4px 12px -6px rgba(15,58,41,.7)}
+.sec-head h2{font-size:25px;letter-spacing:.01em;padding-top:2px}
+.sec-sub{color:var(--muted);font-size:13px;margin:2px 0 0;letter-spacing:.03em}
+.sec-body{margin-left:58px}
+@media(max-width:900px){.sec-body{margin-left:0}}
+
+.card{background:var(--card);border:1px solid #e6e1d4;border-radius:var(--radius);padding:26px 28px;box-shadow:var(--shadow)}
+.card + .card{margin-top:18px}
+h3{font-size:18.5px;margin:30px 0 10px;display:flex;align-items:center;gap:9px}
+h3::before{content:"";width:4px;height:17px;border-radius:2px;background:var(--amber);flex:0 0 auto}
+h4{font-size:15.5px;margin:18px 0 6px;color:var(--green)}
+.card h3:first-child{margin-top:0}
+
+/* ============ 提示框 ============ */
+.box{border-radius:10px;padding:16px 20px;margin:18px 0;font-size:15px;border:1px solid;position:relative}
+.box .lbl{display:inline-block;font-size:11px;letter-spacing:.14em;font-weight:700;margin-bottom:6px;font-family:var(--sans)}
+.box p:last-child{margin-bottom:0}
+.box p:first-of-type{margin-top:0}
+.def{background:var(--green-soft);border-color:var(--green-line)}
+.def .lbl{color:var(--green)}
+.tip{background:var(--blue-soft);border-color:#cfe0ea}
+.tip .lbl{color:var(--blue)}
+.warn{background:var(--red-soft);border-color:#efd3ce}
+.warn .lbl{color:var(--red)}
+.ext{background:var(--amber-soft);border-color:#eddfc3}
+.ext .lbl{color:var(--amber)}
+.quote{background:#f2efe6;border-left:3px solid #c9b892;border-radius:0 8px 8px 0;padding:14px 20px;color:#4d5a50;font-size:14.5px;font-style:normal}
+.quote cite{display:block;font-style:normal;font-size:12px;color:#8b9488;margin-top:6px}
+
+/* ============ 表格 ============ */
+.tw{overflow-x:auto;margin:18px 0;border:1px solid #e6e1d4;border-radius:10px;background:#fff}
+table{border-collapse:collapse;width:100%;font-size:14.5px;min-width:520px}
+th,td{padding:11px 15px;text-align:left;border-bottom:1px solid #eee9dd;vertical-align:top}
+th{background:#f1f5f0;color:var(--green-deep);font-weight:600;font-size:13.5px;letter-spacing:.02em;white-space:nowrap}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#fbfaf5}
+td.c,th.c{text-align:center}
+.tb-note{font-size:12.5px;color:var(--muted);margin-top:-8px}
+
+/* ============ 列表 ============ */
+ul.clean{list-style:none;padding-left:0;margin:12px 0}
+ul.clean>li{position:relative;padding-left:22px;margin:9px 0}
+ul.clean>li::before{content:"";position:absolute;left:4px;top:.72em;width:6px;height:6px;border-radius:50%;background:var(--green);opacity:.55}
+ol.steps{counter-reset:s;list-style:none;padding-left:0;margin:14px 0}
+ol.steps>li{counter-increment:s;position:relative;padding-left:40px;margin:12px 0}
+ol.steps>li::before{content:counter(s);position:absolute;left:0;top:2px;width:24px;height:24px;border-radius:7px;background:var(--green-soft);color:var(--green);font-family:var(--mono);font-size:12.5px;display:flex;align-items:center;justify-content:center;font-weight:600}
+
+/* ============ 流程图式链条 ============ */
+.chain{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:16px 0;padding:18px;background:#fbfaf6;border:1px dashed var(--green-line);border-radius:10px;font-size:15px}
+.chain .node{padding:6px 14px;background:#fff;border:1px solid var(--green-line);border-radius:8px;font-weight:600;color:var(--green-deep);white-space:nowrap}
+.chain .node.prod{background:var(--green);color:#fff;border-color:var(--green)}
+.chain .node.top{background:var(--amber-soft);border-color:#e3cfa8;color:#7a5318}
+.chain .ar{color:var(--green);font-size:15px;letter-spacing:-1px}
+.chain .cap{font-size:12px;color:var(--muted);margin-left:6px}
+
+/* ============ 营养级阶梯 ============ */
+.ladder{display:flex;flex-direction:column-reverse;gap:6px;margin:18px 0}
+.ladder div{padding:9px 16px;border-radius:7px;font-size:14px;color:#fff;background:var(--green)}
+.ladder div:nth-child(2){background:#2f7454}
+.ladder div:nth-child(3){background:#559070}
+.ladder div:nth-child(4){background:#8ab196;color:#12301f}
+.ladder div:nth-child(5){background:#bcd4c2;color:#12301f}
+
+/* ============ 图 ============ */
+figure{margin:22px 0;background:#fff;border:1px solid #e6e1d4;border-radius:12px;padding:18px}
+figcaption{font-size:12.5px;color:var(--muted);text-align:center;margin-top:10px;letter-spacing:.02em}
+svg{display:block;max-width:100%;height:auto;margin:0 auto}
+.svg-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.svg-grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.svg-grid figure{margin:0;padding:12px 12px 10px}
+@media(max-width:620px){.svg-grid.two{grid-template-columns:1fr}}
+
+/* ============ 题目 ============ */
+.q{border:1px solid #e6e1d4;border-radius:12px;background:#fff;padding:22px 24px;margin:18px 0;box-shadow:0 1px 0 rgba(22,35,28,.03)}
+.q-head{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:8px}
+.q-no{font-family:var(--mono);font-size:11.5px;background:var(--green-deep);color:#fff;padding:2px 8px;border-radius:5px;letter-spacing:.04em}
+.src{font-size:11.5px;color:var(--muted);border:1px solid #e2ddd0;padding:2px 8px;border-radius:999px;background:#fbfaf6}
+.q-stem{font-size:15.5px;color:#25332a;margin:8px 0 4px}
+.opts{list-style:none;padding:0;margin:10px 0;display:grid;gap:5px}
+.opts li{padding:7px 12px;border-radius:7px;font-size:15px;border:1px solid transparent;transition:.15s}
+.opts li:hover{background:#f7f8f4;border-color:#e6e1d4}
+.opts .k{font-family:var(--mono);color:var(--green);font-weight:700;margin-right:9px}
+details.ans{margin-top:14px;border-top:1px dashed #e2ddd0;padding-top:10px}
+details.ans summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:8px;font-size:13.5px;color:var(--green);font-weight:600;padding:6px 14px;background:var(--green-soft);border:1px solid var(--green-line);border-radius:999px;transition:.15s;user-select:none}
+details.ans summary::-webkit-details-marker{display:none}
+details.ans summary::after{content:"展开 ▾";font-weight:400;font-size:12px;color:var(--muted)}
+details.ans[open] summary::after{content:"收起 ▴"}
+details.ans summary:hover{background:#dcebe0}
+.ans-body{margin-top:12px;padding:16px 18px;background:#fbfaf5;border-radius:9px;border-left:3px solid var(--green);font-size:14.5px;animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.ans-body .key{display:inline-block;background:#fff;border:1px solid var(--green-line);border-radius:6px;padding:1px 9px;font-weight:700;color:var(--green-deep);margin-right:4px}
+.score{background:var(--amber-soft);border:1px dashed #e3cfa8;border-radius:8px;padding:10px 14px;margin-top:10px;font-size:13.5px;color:#6d4f1c}
+.score b{color:#7a5318}
+
+/* ============ 判断题 ============ */
+.judge{border:1px solid #e6e1d4;border-radius:10px;overflow:hidden;background:#fff}
+.judge .row{display:grid;grid-template-columns:1fr auto;gap:12px;padding:13px 18px;border-bottom:1px solid #f0ece2;font-size:14.5px;align-items:start}
+.judge .row:last-child{border-bottom:none}
+.judge .mark{font-weight:700;font-size:13px;white-space:nowrap;padding-top:2px}
+.judge .mark.t{color:var(--green)}
+.judge .mark.f{color:var(--red)}
+.judge .why{grid-column:1/-1;font-size:13px;color:var(--muted);border-left:2px solid #ece6d8;padding-left:10px;margin-top:2px}
+
+/* ============ 自测 ============ */
+.quiz{background:linear-gradient(180deg,#fffdf9,#f8f6ef);border:1px solid #e6e1d4;border-radius:14px;padding:26px 28px}
+.quiz .q-item{padding:16px 0;border-bottom:1px dashed #e2ddd0}
+.quiz .q-item:last-of-type{border-bottom:none}
+.quiz .qh{font-size:15px;margin-bottom:10px}
+.quiz .qh span{font-family:var(--mono);color:var(--green);margin-right:8px}
+.quiz button.opt{display:block;width:100%;text-align:left;background:#fff;border:1px solid #e6e1d4;border-radius:8px;padding:9px 14px;margin:6px 0;font-size:14.5px;font-family:var(--sans);color:var(--ink);cursor:pointer;transition:.15s}
+.quiz button.opt:hover{border-color:var(--green);background:#f4f8f4}
+.quiz button.opt.ok{border-color:#6aa27f;background:#e9f4ec}
+.quiz button.opt.no{border-color:#d19a92;background:#fbeae7}
+.quiz .fb{font-size:13.5px;margin-top:8px;color:var(--muted);display:none}
+.quiz .fb.show{display:block}
+.quiz-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:18px;padding-top:16px;border-top:1px solid #e6e1d4;font-size:14px}
+.btn{font-family:var(--sans);font-size:13.5px;padding:8px 20px;border-radius:999px;border:1px solid var(--green);background:var(--green);color:#fff;cursor:pointer;transition:.15s}
+.btn:hover{background:var(--green-deep)}
+.btn.ghost{background:transparent;color:var(--green)}
+.btn.ghost:hover{background:var(--green-soft)}
+
+/* ============ 小结 ============ */
+.sum-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin:18px 0}
+.sum-card{background:#fff;border:1px solid #e6e1d4;border-radius:11px;padding:16px 18px}
+.sum-card h4{margin:0 0 8px;font-size:14.5px;display:flex;align-items:center;gap:7px}
+.sum-card h4 i{width:20px;height:20px;border-radius:6px;background:var(--green-soft);color:var(--green);font-style:normal;font-size:11px;display:flex;align-items:center;justify-content:center;font-family:var(--mono)}
+.sum-card p{font-size:13.5px;margin:4px 0;color:#3d4d42;line-height:1.7}
+
+footer{border-top:1px solid #e2ddd0;margin-top:20px;padding:30px 0 10px;font-size:12.5px;color:var(--muted);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer a{color:var(--muted);text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px}
+footer a:hover{color:var(--green)}
+
+#top{position:fixed;right:22px;bottom:26px;width:42px;height:42px;border-radius:50%;background:var(--green);color:#fff;border:none;cursor:pointer;font-size:16px;box-shadow:0 8px 20px -8px rgba(15,58,41,.7);opacity:0;pointer-events:none;transition:.2s;z-index:60}
+#top.show{opacity:1;pointer-events:auto}
+
+@media(max-width:900px){
+  .layout{grid-template-columns:1fr;gap:0;padding:0 18px}
+  nav.toc{position:static;max-height:none;padding:22px 0 6px;border-bottom:1px solid #e2ddd0;margin-bottom:8px}
+  nav.toc .toc-list{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+  .toc-extra{display:none}
+  main{padding-top:22px}
+  .card{padding:20px 18px}
+  .q{padding:18px 16px}
+  .hero-inner{padding:40px 20px 34px}
+  .eyebrow{font-size:10.5px;letter-spacing:.1em;gap:8px}
+  .eyebrow .line{width:22px}
+}
+@media print{
+  body{background:#fff}
+  nav.toc,#progress,#top,.quiz-bar{display:none}
+  .layout{display:block;max-width:none;padding:0}
+  .hero{background:#0e3a29 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  section{page-break-inside:auto}
+  .q,figure,.card{box-shadow:none}
+  details.ans{display:block}
+  details.ans summary{display:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#s1">跳到正文</a>
+
+<div class="ai-notice" role="note">
+  <span class="dot" aria-hidden="true"></span>
+  <strong>本文件包含AI生成内容</strong>
+  <span class="sub">内容由人工智能辅助生成并经人工审校，仅供教学参考；学科表述请以课程标准与权威资料为准。</span>
+</div>
+
+<div id="progress"></div>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow"><span class="line"></span>高中生物学 · 选择性必修2 · 生态系统</div>
+    <h1>营养结构：食物链与食物网
+      <small>一条链，一张网：谁吃谁，决定了能量与物质的去向</small>
+    </h1>
+    <p class="lead">从草原上的一场捕食，到一张联结万千物种的生命之网——本节带你建立“营养结构”这一核心观念，并掌握高考中高频的判定与计算方法。</p>
+    <div class="chips">
+      <span class="chip">概念精讲</span>
+      <span class="chip">拓展提升</span>
+      <span class="chip">方法建模</span>
+      <span class="chip">易错辨析</span>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <nav class="toc">
+    <h5>本节目录</h5>
+    <div class="toc-list">
+      <a href="#s1"><span class="n">01</span>学习导航</a>
+      <a href="#s2"><span class="n">02</span>情境导入</a>
+      <a href="#s3"><span class="n">03</span>营养结构</a>
+      <a href="#s4"><span class="n">04</span>食物链</a>
+      <a href="#s5"><span class="n">05</span>食物网</a>
+      <a href="#s6"><span class="n">06</span>营养级</a>
+      <a href="#s7"><span class="n">07</span>生物富集</a>
+      <a href="#s8"><span class="n">08</span>生态金字塔</a>
+      <a href="#s9"><span class="n">09</span>方法建模</a>
+      <a href="#s10"><span class="n">10</span>易错辨析</a>
+      <a href="#s11"><span class="n">11</span>小结自测</a>
+    </div>
+    <div class="toc-extra">
+      <strong style="color:var(--green-deep)">使用建议</strong><br>
+      第一遍通读“概念精讲”，第二遍只看“方法建模 + 易错辨析”，第三遍做自测并回看错题。答案默认折叠，请先动笔再展开。
+    </div>
+  </nav>
+
+  <main>
+
+  <!-- ================= 01 ================= -->
+  <section id="s1">
+    <div class="sec-head">
+      <div class="sec-num">01</div>
+      <div>
+        <h2>学习导航：这一节到底要学什么</h2>
+        <p class="sec-sub">先看清地图，再走进森林</p>
+      </div>
+    </div>
+    <div class="sec-body">
+      <div class="card">
+        <h3>本节在知识体系中的位置</h3>
+        <p>生态系统的<strong>组成成分</strong>包括非生物成分，以及生产者、消费者、分解者三类生物成分；本节要解决的问题是这些成分之间<strong>“谁吃谁”</strong>，即<strong>营养结构</strong>。此后讨论的<strong>能量流动</strong>与<strong>物质循环</strong>，都必须沿着这条“通道”进行。</p>
+        <div class="chain">
+          <span class="node prod">组成成分</span><span class="ar">→</span>
+          <span class="node">营养结构<br><span style="font-weight:400;font-size:11px">食物链 / 食物网</span></span><span class="ar">→</span>
+          <span class="node">能量流动</span><span class="ar">·</span>
+          <span class="node">物质循环</span><span class="ar">→</span>
+          <span class="node top">稳定性</span>
+        </div>
+        <p class="tb-note" style="text-align:center">一条逻辑主线，贯穿整个“生态系统”专题。</p>
+      </div>
+
+      <div class="card">
+        <h3>学习目标（对照课标）</h3>
+        <div class="tw">
+          <table>
+            <thead><tr><th style="width:96px">维度</th><th>具体目标</th><th style="width:118px">能级要求</th></tr></thead>
+            <tbody>
+              <tr><td>生命观念</td><td>能用“营养结构”解释生态系统中生物之间的相互联系，形成<strong>结构与功能相适应</strong>、<strong>整体性</strong>的观念</td><td>理解 / 应用</td></tr>
+              <tr><td>科学思维</td><td>能依据取食关系构建食物链与食物网；能用能量递减、生物富集规律进行<strong>演绎推理</strong></td><td>应用 / 分析</td></tr>
+              <tr><td>科学探究</td><td>能根据能量、生物量、有害物质浓度等数据<strong>反推</strong>营养关系，并评价证据的可靠性</td><td>综合运用</td></tr>
+              <tr><td>社会责任</td><td>能解释生物富集对人类健康的危害，认同减少污染物排放、保护生物多样性的意义</td><td>认同 / 参与</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h4>学完本节，你应当能独立完成这 5 件事</h4>
+        <ol class="steps">
+          <li>准确说出<strong>营养结构、食物链、食物网、营养级、生物富集、生态金字塔</strong>六个概念的内涵与外延。</li>
+          <li>规范书写食物链，并在复杂食物网中<strong>数清食物链条数</strong>、判断某生物占有的<strong>全部营养级</strong>。</li>
+          <li>说明陆地生态系统以腐食食物链为主、海洋以捕食食物链为主的原因。</li>
+          <li>区分三种生态金字塔，解释生物量金字塔与数量金字塔<strong>倒置</strong>的条件。</li>
+          <li>依据能量、生物量或污染物浓度数据构建食物链（网），并完成相关计算与简答。</li>
+        </ol>
+      </div>
+
+      <div class="card">
+        <h3>高考怎么考：一张表看清命题重心</h3>
+        <div class="tw">
+          <table>
+            <thead><tr><th>考点</th><th>常见题型</th><th>难度</th><th>命题切口</th></tr></thead>
+            <tbody>
+              <tr><td>营养级的判定</td><td>选择题</td><td>易—中</td><td>“某生物属于第几营养级”“占几个营养级”</td></tr>
+              <tr><td>食物链（网）的构建</td><td>选择题、非选择题</td><td>中</td><td>据能量、生物量、重金属浓度、数量曲线反推</td></tr>
+              <tr><td>食物链计数与数量变化</td><td>选择题</td><td>中</td><td>“有多少条食物链”“某生物减少后其他生物如何变”</td></tr>
+              <tr><td>生物富集</td><td>选择题、非选择题</td><td>中—难</td><td>污染物浓度与营养级的关系、对人体健康的影响</td></tr>
+              <tr><td>生态金字塔</td><td>选择题</td><td>中</td><td>哪种金字塔可倒置、倒置的原因</td></tr>
+              <tr><td>食物网与稳定性</td><td>选择题、非选择题</td><td>中</td><td>“食物网越复杂，抵抗力稳定性越强”</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="box tip">
+          <span class="lbl">命题趋势</span>
+          <p>近几年高考不再孤立考查“背概念”，而是把本节知识放进<strong>真实情境</strong>（如某湿地治理、某海域污染、农业生态工程）中，要求考生<strong>读表、读图、推理、说理</strong>。因此本讲义在每个知识点后都配了“为什么”，而不是只给结论。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 02 ================= -->
+  <section id="s2">
+    <div class="sec-head">
+      <div class="sec-num">02</div>
+      <div>
+        <h2>情境导入：草原上的一天</h2>
+        <p class="sec-sub">从一场捕食，看一张网如何织成</p>
+      </div>
+    </div>
+    <div class="sec-body">
+      <div class="card">
+        <p>想象一片草原：牧草在阳光下生长，昆虫、兔子、鼠类在其中取食；蛇类、鸟类、兽类又以它们为食；蛙在草丛中伺机捕虫，却也可能成为蛇的猎物；猛禽在空中盘旋，一旦发现蛇、鼠便俯冲而下……</p>
+        <div class="box def">
+          <span class="lbl">一句话抓住要害</span>
+          <p>一个物种既以其他物种为食，同时也被另一些物种所食。</p>
+        </div>
+        <p>这幅图景看似在讲“弱肉强食”，实则揭示了一个更深刻的生态学事实：<strong>生物之间并不是孤立的，也不是和平共处的，而是通过“吃与被吃”结成了一张有方向、有层级的网。</strong>能量就在这张网中从一处流向另一处。</p>
+        <h4>带着三个问题读下去</h4>
+        <ul class="clean">
+          <li>为什么食物链的箭头只能是<strong>单向</strong>的？箭头到底表示什么？</li>
+          <li>为什么说“狼少了，羊未必更多”？一张网比一条链“结实”在哪里？</li>
+          <li>为什么处于食物链顶端的老鹰，体内农药浓度可能是草的<strong>上万倍</strong>？</li>
+        </ul>
+        <div class="box tip">
+          <span class="lbl">学法提示</span>
+          <p>本节的所有概念都围绕一个动作展开——<strong>“吃”</strong>。抓住“谁吃谁”，就抓住了营养结构；抓住“能量随吃而流动、物质随吃而积累”，就同时抓住了能量流动与生物富集两条主线。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 03 ================= -->
+  <section id="s3">
+    <div class="sec-head">
+      <div class="sec-num">03</div>
+      <div>
+        <h2>营养结构：生态系统的“交通网”</h2>
+        <p class="sec-sub">核心概念一 · 理解“结构”二字的份量</p>
+      </div>
+    </div>
+    <div class="sec-body">
+      <div class="card">
+        <h3>概念建立</h3>
+        <div class="box def">
+          <span class="lbl">核心概念 · 营养结构</span>
+          <p>生态系统中，生物之间以<strong>食物营养</strong>为纽带，结成<strong>食物链和食物网</strong>；这一结构即<strong>营养结构</strong>，也是<strong>物质循环与能量流动的主要途径</strong>。</p>
+        </div>
+        <p>请逐字拆解这个定义，三个关键词缺一不可：</p>
+        <div class="tw">
+          <table>
+            <thead><tr><th style="width:110px">关键词</th><th>含义</th><th>为什么重要</th></tr></thead>
+            <tbody>
+              <tr><td><strong>食物营养</strong></td><td>联结的纽带是“吃与被吃”，不是空间位置，也不是血缘</td><td>排除了“同一片草地上的草和石头”这类无营养联系的关系</td></tr>
+              <tr><td><strong>食物链和食物网</strong></td><td>结构的具体形式：链是“线”，网是“面”</td><td>说明营养结构既有线性的一面，也有网络的一面</td></tr>
+              <tr><td><strong>主要途径</strong></td><td>物质与能量进出生物群落的“通道”</td><td>把“结构”与“功能”连接起来，是本章的总纲</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>结构层次：营养结构只是“结构”的一半</h3>
+        <p>这是高考选择题的经典陷阱：<strong>生态系统的结构 ≠ 营养结构</strong>。</p>
+        <div class="tw">
+          <table>
+            <thead><tr><th style="width:180px">生态系统的结构</th><th>包含内容</th><th style="width:150px">是否属于营养结构</th></tr></thead>
+            <tbody>
+              <tr><td rowspan="4"><strong>组成成分</strong></td><td>非生物的物质和能量（阳光、水、无机盐、空气）</td><td class="c">否</td></tr>
+              <tr><td>生产者（自养生物）</td><td class="c">参与构成</td></tr>
+              <tr><td>消费者（异养生物）</td><td class="c">参与构成</td></tr>
+              <tr><td>分解者（腐生生物）</td><td class="c">一般不参与捕食食物链</td></tr>
+              <tr><td><strong>营养结构</strong></td><td>食物链、食物网（由生产者和消费者通过取食关系构成）</td><td class="c">——</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="box warn">
+          <span class="lbl">易错点</span>
+          <p>“某生态系统的营养结构由生产者、消费者和分解者共同构成”——<strong>错误</strong>。高中阶段讨论的<strong>捕食食物链</strong>只由生产者和消费者通过取食关系构成，分解者不进入捕食食物链，也不占营养级。（腐食食物链是另一类型，起点为遗体、落叶等现成有机物，参与者为腐食动物与微生物，同样<strong>不划分营养级</strong>。）</p>
+        </div>
+
+        <h3>为什么说它是“主要途径”</h3>
+        <p>因为生产者固定的太阳能，只有沿着食物链（网）才能<strong>逐级传递</strong>给各级消费者；生物体所需的碳、氮、磷等元素，也只有通过取食与被取食，才能在各营养级之间<strong>往返循环</strong>。若把生态系统比作一座城市，组成成分是“建筑与居民”，营养结构就是“道路与管网”——没有路，人和物资都动不了。</p>
+
+        <h3>三类“营养关系”要分清</h3>
+        <div class="tw">
+          <table>
+            <thead><tr><th style="width:130px">关系</th><th>实质</th><th>举例</th><th style="width:110px">是否属营养结构</th></tr></thead>
+            <tbody>
+              <tr><td>捕食</td><td>一种生物以另一种生物为食</td><td>兔吃草、鹰吃兔</td><td class="c">是（主要形式）</td></tr>
+              <tr><td>寄生</td><td>一种生物生活在另一种生物体表或体内并获取营养</td><td>菟丝子寄生于大豆、蛔虫寄生于人</td><td class="c">广义属于（非重点）</td></tr>
+              <tr><td>腐生</td><td>分解已死亡的生物遗体或排泄物</td><td>蚯蚓分解落叶、蘑菇分解朽木</td><td class="c">属腐食食物链</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="tb-note">注意：竞争关系本身不是营养联系，但两种生物捕食同一对象时，会同时存在<strong>竞争</strong>关系，这是食物网分析的常考点。<br>另：寄生食物链在生态学上成立，中学阶段以捕食食物链与腐食食物链为主，寄生链不作重点。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 04 ================= -->
+  <section id="s4">
+    <div class="sec-head">
+      <div class="sec-num">04</div>
+      <div>
+        <h2>食物链：单向的能量传递通道</h2>
+        <p class="sec-sub">核心概念二 · 从“一条线”看懂能量流向</p>
+      </div>
+    </div>
+    <div class="sec-body">
+      <div class="card">
+        <h3>概念建立</h3>
+        <div class="box def">
+          <span class="lbl">核心概念 · 食物链（food chain）</span>
+          <p>生态系统中，各生物之间通过一系列的<strong>取食与被取食</strong>关系，把<strong>生产者所固定的能量</strong>逐级传递下去；这种<strong>单向</strong>的营养关系，称为食物链。</p>
+        </div>
+        <p>三个限定词，决定了食物链的基本性质：</p>
+        <ul class="clean">
+          <li><strong>“一系列”</strong>——至少两个环节，通常三个以上，起点必须是生产者（捕食食物链）。</li>
+          <li><strong>“生产者所固定的能量”</strong>——食物链运输的“货物”是能量，而能量的最初来源是生产者固定的太阳能。</li>
+          <li><strong>“单向”</strong>——箭头由<strong>被捕食者</strong>指向<strong>捕食者</strong>，表示能量流动方向；能量不能倒流，因为捕食关系不可逆，且能量在传递中已大量散失。</li>
+        </ul>
+
+        <div class="chain">
+          <span class="node prod">草</span><span class="ar">→</span>
+          <span class="node">兔</span><span class="ar">→</span>
+          <span class="node top">狐</span>
+          <span class="cap">第一营养级 → 第二营养级 → 第三营养级</span>
+        </div>
+        <div class="box warn">
+          <span class="lbl">最容易失分的地方</span>
+          <p>箭头方向写反。请牢记：<strong>箭头指向捕食者（吃的一方），不指向被吃的一方</strong>。“草→兔”读作“草被兔吃”，箭尾是能量来源，箭头是能量去向。</p>
+        </div>
+
+        <h3>两类食物链：起点不同，地位不同</h3>
+        <div class="tw">
+          <table>
+            <thead><tr><th style="width:120px">比较项</th><th>捕食食物链</th><th>腐食食物链</th></tr></thead>
+            <tbody>
+              <tr><td>起点</td><td><strong>生产者</strong>（活的绿色植物）</td><td><strong>死亡生物或现成有机物</strong>（遗体、落叶、粪便）</td></tr>
+              <tr><td>能量来源</td><td>生产者新固定的太阳能</td><td>生物遗体中有机物储存的化学能</td></tr>
+              <tr><td>典型实例</td><td>草→兔→狐；浮游植物→浮游动物→鱼</td><td>枯枝落叶→蚯蚓→鼩鼱；遗体→蜣螂→食虫鸟</td></tr>
+              <tr><td>主要分布</td><td><strong>海洋生态系统</strong>；也可存在于陆地</td><td><strong>大多数陆地生态系统和浅水生态系统</strong></td></tr>
+              <tr><td>营养级</td><td>可完整划分第一、二、三……营养级</td><td>起点不是生产者，<strong>一般不划分营养级</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="box tip">
+          <span class="lbl">重要结论</span>
+          <p>在任何生态系统中，都<strong>同时存在</strong>捕食食物链和腐食食物链，只是二者所占比重不同。</p>
+        </div>
+
+        <h3>为什么陆地以腐食食物链为主，海洋却以捕食食物链为主？</h3>
+        <p>这是本节最容易被“背结论”、却最该“讲道理”的地方，也是非选择题的高频设问点。</p>
+        <h4>（1）陆地与浅水：大部分有机物“死后才被利用”</h4>
+        <ul class="clean">
+          <li>陆生植物（尤其是木本植物）含有大量<strong>纤维素、木质素</strong>，多数植食动物难以消化；</li>
+          <li>植物体量大、寿命长，<strong>只有部分器官（叶、果、种子）被取食</strong>，根、茎、枯枝落叶最终归于土壤；</li>
+          <li>因此，生物体内的有机物质<strong>大部分不是被捕食，而是死亡后被腐食动物和微生物利用</strong>，腐食食物链因而占主导。</li>
+        </ul>
+        <h4>（2）海洋：浮游植物“小而快”，几乎被整体吞食</h4>
+        <ul class="clean">
+          <li>海洋生产者以<strong>单细胞藻类</strong>为主，个体小、细胞壁薄、含纤维素少、繁殖极快、世代周期短；</li>
+          <li>它们可被浮游动物<strong>整个吞食并消化</strong>，有机物迅速转化为下一营养级的生物量；</li>
+          <li>死亡后形成的碎屑很快沉降或分解，腐食途径相对次要，故以捕食食物链为主。</li>
+        </ul>
+        <div class="box ext">
+          <span class="lbl">拓展 · 数字背后的真相</span>
+          <p>陆地生态系统中，真正被植食动物取食的初级生产量通常只占<strong>百分之几到十几</strong>，其余绝大部分通过<strong>枯枝落叶</strong>进入腐食食物链，由分解者（细菌、真菌）和腐食动物（蚯蚓、马陆、蜣螂）完成物质归还。因此，腐食食物链不是“边角料”，而是陆地生态系统物质循环的<strong>主渠道</strong>。这也是为什么“没有分解者，生态系统会崩溃”。</p>
+        </div>
+
+        <h3>食物链的书写规范（评分点逐条对照）</h3>
+        <div class="tw">
+          <table>
+            <thead><tr><th style="width:52px">序号</th><th>规范要求</th><th>正确示例</th><th>错误示例及原因</th></tr></thead>
+            <tbody>
+              <tr><td class="c">①</td><td>起点必须是<strong>生产者</strong></td><td>草→鼠→蛇</td><td>鼠→蛇→鹰（起点非生产者）</td></tr>
+              <tr><td class="c">②</td><td>箭头指向<strong>捕食者</strong></td><td>草→兔</td><td>兔→草（方向反了）</td></tr>
+              <tr><td class="c">③</td><td>不写<strong>分解者</strong>和非生物成分</td><td>草→兔→狐</td><td>草→兔→狐→细菌（分解者不进入捕食链）</td></tr>
+              <tr><td class="c">④</td><td>必须写到<strong>最高营养级</strong>（题目要求的终点）</td><td>草→昆虫→蛙→蛇→鹰</td><td>草→昆虫→蛙（未写完）</td></tr>
+              <tr><td class="c">⑤</td><td>用“→”连接，<strong>不用“—”或“,”</strong></td><td>草→兔→狐</td><td>草—兔—狐（符号不规范）</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="box tip">
+          <span class="lbl">关于腐食食物链的书写</span>
+          <p>腐食食物链的起点是<strong>遗体、落叶或粪便</strong>，例如“枯枝落叶→蚯蚓→鼩鼱”。它不以生产者为起点，因而<strong>不能划分第一营养级</strong>；高中阶段要求“写食物链”时，默认写<strong>捕食食物链</strong>，除非题目明确要求写腐食食物链。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 05 ================= -->
+  <section id="s5">
+    <div class="sec-head">
+      <div class="sec-num">05</div>
+      <div>
+        <h2>食物网：当食物链彼此交错</h2>
+        <p class="sec-sub">核心概念三 · 从“线”到“网”，稳定性由此而来</p>
+      </div>
+    </div>
+    <div class="sec-body">
+      <div class="card">
+        <h3>概念建立</h3>
+        <div class="box def">
+          <span class="lbl">核心概念 · 食物网（food web）</span>
+          <p>一种植物常被多种植食动物取食，一种植食动物既吃多种植物，也可能被多种肉食动物捕食；许多食物链由此<strong>彼此交错</strong>，形成复杂的<strong>单向</strong>营养关系，这就是食物网。</p>
+        </div>
+        <p>食物网形成的根本原因，是生物的<strong>食性具有“一般化”倾向</strong>：</p>
+        <ul class="clean">
+          <li>一种植物 → 被多种植食动物取食（一对多）；</li>
+          <li>一种植食动物 → 吃多种植物（多对一）；</li>
+          <li>一种动物 → 既吃植物又吃动物（杂食），既被这种捕食者吃又被那种捕食者吃（多对多）。</li>
+        </ul>
+        <p>“多对多”一旦叠加，线就织成了网。<strong>每种生物都位于食物链的某一环，并通过不同的食物链与其他生物相连。</strong></p>
+
+        <figure>
+          <svg viewBox="0 0 760 470" role="img" aria-label="某陆地生态系统食物网示意图">
+            <defs>
+              <marker id="ar1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M0,0 L10,5 L0,10 z" fill="#5b7f68"/>
+              </marker>
+            </defs>
+            <rect x="0" y="0" width="760" height="470" fill="#fdfcf8"/>
+            <g stroke="#5b7f68" stroke-width="1.5" fill="none" marker-end="url(#ar1)" opacity=".9">
+              <path d="M350,400 L190,355"/>
+              <path d="M400,400 L465,355"/>
+              <path d="M415,400 L660,355"/>
+              <path d="M140,325 L85,277"/>
+              <path d="M175,325 L200,277"/>
+              <path d="M190,325 L330,277"/>
+              <path d="M108,262 L172,262"/>
+              <path d="M225,247 L305,110"/>
+              <path d="M385,247 L490,195"/>
+              <path d="M500,325 L672,180"/>
+              <path d="M465,325 L355,110"/>
+              <path d="M650,325 L545,195"/>
+              <path d="M495,165 L350,110"/>
+            </g>
+            <g font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="13" text-anchor="middle">
+              <g>
+                <rect x="342" y="400" width="76" height="30" rx="6" fill="#1f5c42"/>
+                <text x="380" y="420" fill="#fff" font-weight="600">植物</text>
+              </g>
+              <g>
+                <rect x="122" y="325" width="68" height="28" rx="6" fill="#e7f0e9" stroke="#a9c6b4"/>
+                <text x="156" y="344" fill="#16432f">昆虫</text>
+              </g>
+              <g>
+                <rect x="442" y="325" width="64" height="28" rx="6" fill="#e7f0e9" stroke="#a9c6b4"/>
+                <text x="474" y="344" fill="#16432f">兔</text>
+              </g>
+              <g>
+                <rect x="642" y="325" width="60" height="28" rx="6" fill="#e7f0e9" stroke="#a9c6b4"/>
+                <text x="672" y="344" fill="#16432f">鼠</text>
+              </g>
+              <g>
+                <rect x="32" y="247" width="60" height="28" rx="6" fill="#f2f6f0" stroke="#a9c6b4"/>
+                <text x="62" y="266" fill="#16432f">蜘蛛</text>
+              </g>
+              <g>
+                <rect x="172" y="247" width="76" height="28" rx="6" fill="#f2f6f0" stroke="#a9c6b4"/>
+                <text x="210" y="266" fill="#16432f">食虫鸟</text>
+              </g>
+              <g>
+                <rect x="322" y="247" width="76" height="28" rx="6" fill="#f2f6f0" stroke="#a9c6b4"/>
+                <text x="360" y="266" fill="#16432f">蛙</text>
+              </g>
+              <g>
+                <rect x="482" y="165" width="64" height="28" rx="6" fill="#f7eedd" stroke="#d9bf92"/>
+                <text x="514" y="184" fill="#6b4a12">蛇</text>
+              </g>
+              <g>
+                <rect x="282" y="80" width="64" height="28" rx="6" fill="#f7eedd" stroke="#d9bf92"/>
+                <text x="314" y="99" fill="#6b4a12">鹰</text>
+              </g>
+              <g>
+                <rect x="652" y="150" width="64" height="28" rx="6" fill="#f7eedd" stroke="#d9bf92"/>
+                <text x="684" y="169" fill="#6b4a12">狐</text>
+              </g>
+            </g>
+            <g font-family="PingFang SC,sans-serif" font-size="10.5" fill="#8a968c">
+              <text x="16" y="20">注：箭头表示能量流动方向（由被捕食者指向捕食者）</text>
+            </g>
+          </svg>
+          <figcaption>图 1　某陆地生态系统的部分食物网（示意）</figcaption>
+        </figure>
+
+        <h4>读图任务（请先自己数，再看答案）</h4>
+        <ol class="steps">
+          <li>图中以“植物”为起点的食物链共有几条？</li>
+          <li>鹰占有哪几个营养级？</li>
+          <li>图中哪些生物之间既有捕食关系又有竞争关系？</li>
+        </ol>
+        <details class="ans">
+          <summary>参考答案</summary>
+          <div class="ans-body">
+            <p><span class="key">1</span>共 <strong>6 条</strong>：① 植物→昆虫→蜘蛛→食虫鸟→鹰；② 植物→昆虫→食虫鸟→鹰；③ 植物→昆虫→蛙→蛇→鹰；④ 植物→兔→狐；⑤ 植物→兔→鹰；⑥ 植物→鼠→蛇→鹰。</p>
+            <p><span class="key">2</span>鹰在“植物→兔→鹰”中为<strong>第三</strong>营养级；在“植物→昆虫→食虫鸟→鹰”中为<strong>第四</strong>营养级；在“植物→昆虫→蜘蛛→食虫鸟→鹰”和“植物→昆虫→蛙→蛇→鹰”中为<strong>第五</strong>营养级。故鹰占有<strong>第三、四、五</strong>三个营养级。</p>
+            <p><span class="key">3</span>蜘蛛与食虫鸟：都以昆虫为食（竞争），且食虫鸟捕食蜘蛛（捕食）；蛙与蜘蛛、食虫鸟也因共同取食昆虫而存在竞争关系；此外昆虫、兔、鼠都以植物为食，三者之间亦为竞争。</p>
+            <p style="color:#8a6a2a;font-size:13px">提示：数食物链是“体力活”更是“方法活”，第 09 节给出标准流程，可对照复核。</p>
+          </div>
+        </details>
+
+        <h3>食物网与生态系统的稳定性</h3>
+        <div class="box def">
+          <span class="lbl">核心结论（必背）</span>
+          <p>错综复杂的食物网是生态系统保持<strong>相对稳定</strong>的一个重要条件。如果一条食物链中某种生物减少或消失，则它在食物链上的位置<strong>可能由其他生物来取代</strong>。一般认为，<strong>食物网越复杂，生态系统抵抗外界干扰的能力就越强</strong>。</p>
+        </div>
+        <p>为什么“网”比“链”稳定？可以做一个思想实验：</p>
+        <div class="tw">
+          <table>
+            <thead><tr><th style="width:150px">情形</th><th>简单食物网（链状）</th><th>复杂食物网</th></tr></thead>
+            <tbody>
+              <tr><td>某植食动物突然减少</td><td>唯一的捕食者失去食物，数量随之崩溃</td><td>捕食者可转向其他猎物，<strong>营养级位置被替代</strong>，系统仍能运转</td></tr>
+              <tr><td>某植物受害</td><td>单一植食动物无替代食物</td><td>杂食/多食性动物可改食其他植物</td></tr>
+              <tr><td>抵抗外界干扰能力</td><td>弱</td><td>强</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h4>抵抗力稳定性的两个极端</h4>
+        <div class="tw">
+          <table>
+            <thead><tr><th style="width:130px">生态系统</th><th>生物种类</th><th>食物网</th><th>稳定性</th></tr></thead>
+            <tbody>
+              <tr><td><strong>热带雨林</strong></td><td>最丰富</td><td>最复杂</td><td>地球上<strong>最稳定</strong>的生态系统</td></tr>
+              <tr><td><strong>苔原生态系统</strong></td><td>贫乏</td><td>简单</td><td><strong>最脆弱</strong>、对外力干扰最敏感</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>食物网中的数量变化：三条推理规则</h3>
+        <div class="box tip">
+          <span class="lbl">方法</span>
+          <p><strong>规则一：</strong>第一营养级（生产者）减少 → 其余各营养级生物<strong>都减少</strong>（食物来源总闸门）。<br>
+          <strong>规则二：</strong>某种捕食者（天敌）减少 → 其猎物<strong>先增加</strong>，随后因种内竞争加剧、食物不足而<strong>下降并趋于稳定</strong>（不是无限增长）。<br>
+          <strong>规则三：</strong>某生物减少后，若它的“位置”被其他生物替代，则<strong>不能简单判定</strong>其天敌一定减少——要看替代者是否吃得更多、更少。</p>
+        </div>
+        <div class="box ext">
+          <span class="lbl">拓展 · 营养级联（trophic cascade）</span>
+          <p>食物网中的扰动会沿营养级<strong>上下传递</strong>，形成“级联”效应。经典案例：美国黄石公园重新引入狼后，马鹿被迫改变取食与活动区域，河岸柳树、白杨得以恢复，河狸回归，河道结构改变——<strong>顶级捕食者的有无，能重塑整个生态系统</strong>。这从反面说明：食物网不是静态的名单，而是动态调控的网络；“顶级捕食者消失”往往比“某植食动物消失”后果更深远。</p>
+        </div>
+        <div class="box ext">
+          <span class="lbl">拓展 · “越复杂越稳定”有前提</span>
+          <p>“食物网越复杂，抵抗力稳定性越强”是<strong>相对结论</strong>，不能绝对化。生态系统的稳定性包括<strong>抵抗力稳定性</strong>（受到干扰后维持原状的能力）与<strong>恢复力稳定性</strong>（遭到破坏后恢复原状的能力），二者往往<strong>呈负相关</strong>：热带雨林抵抗力极强，但一旦被大面积砍伐，恢复极慢；草原抵抗力较弱，被破坏后却恢复较快。<br>
+          再看农田：物种少、食物网简单，抵抗力稳定性低，必须靠<strong>除草、治虫、施肥</strong>等人为措施维持。所以，“复杂”只能说明<strong>抗干扰</strong>能力强，并不意味着“可以随意干扰”——超过阈值，任何生态系统都会崩溃。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 06 ================= -->
+  <section id="s6">
+    <div class="sec-head">
+      <div class="sec-num">06</div>
+      <div>
+        <h2>营养级：食物链上的“楼层”</h2>
+        <p class="sec-sub">核心概念四 · 一个位置概念，而不是物种概念</p>
+      </div>
+    </div>
+    <div class="sec-body">
+      <div class="card">
+        <h3>概念建立</h3>
+        <div class="box def">
+          <span class="lbl">核心概念 · 营养级（trophic level）</span>
+          <p>食物链上<strong>某一环节的全部生物</strong>，合称一个营养级。</p>
+        </div>
+        <p>这句话有两个“坑”：</p>
+        <ul class="clean">
+          <li><strong>“全部生物”</strong>——不是某一个物种，而是该环节上<strong>所有物种</strong>的集合；</li>
+          <li><strong>“某一环节”</strong>——营养级是<strong>位置</strong>，位置相同即可归入同一级，与分类地位、体型大小无关。</li>
+        </ul>
+
+        <h4>划分规则</h4>
+        <div class="ladder">
+          <div>第一营养级 · 生产者（所有绿色植物、蓝细菌、硝化细菌等自养生物）</div>
+          <div>第二营养级 · 初级消费者</div>
+          <div>第三营养级 · 次级消费者</div>
+          <div>第四营养级 · 三级消费者</div>
+          <div>第五营养级 · 四级消费者（一般已很难维持）</div>
+        </div>
+        <p style="font-size:13.5px;color:var(--muted)">规律：<strong>第 n 营养级 = （n−1）级消费者</strong>。初级消费者是第二营养级，次级消费者是第三营养级，不要错位。</p>
+
+        <h3>判定流程：三步定位法</h3>
+        <ol class="steps">
+          <li><strong>找起点：</strong>确认食物链的生产者（第一营养级）。</li>
+          <li><strong>逐条数：</strong>列出所有经过目标生物的食物链，数它在该链中排第几位。</li>
+          <li><strong>取并集：</strong>把所有链中的位置合并，得到它占有的<strong>全部营养级</strong>（可能不止一个）。</li>
+        </ol>
+        <div class="box tip">
+          <span class="lbl">示例</span>
+          <p>在“草→昆虫→蛙→蛇→鹰”与“草→鼠→鹰”构成的食物网中：鹰在第一条链中排第 5 位（第五营养级），在第二条链中排第 3 位（第三营养级）。因此鹰<strong>同时占有第三、第五两个营养级</strong>，但它是<strong>三级消费者和四级消费者</strong>——两个身份并存。</p>
+        </div>
+
+        <h3>三个必须记牢的结论</h3>
+        <div class="tw">
+          <table>
+            <thead><tr><th style="width:190px">结论</th><th>解释</th><th>高考常见表述</th></tr></thead>
+            <tbody>
+              <tr><td><strong>同一种生物可占多个营养级</strong></td><td>杂食动物的食物来源跨营养级；同一物种在不同食物链中位置不同</td><td>“该生物占有第×、×营养级”</td></tr>
+              <tr><td><strong>营养级 ≠ 消费者级别</strong></td><td>二者相差 1；且营养级包含生产者，消费者级别不包含</td><td>“次级消费者属于第三营养级”</td></tr>
+              <tr><td><strong>分解者不占营养级</strong></td><td>分解者不参与捕食食物链，不以“被吃”的方式传递能量</td><td>“分解者不属于任何营养级”</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>为什么营养级一般不超过 5 个？</h3>
+        <p>这是“能量流动逐级递减”的必然结果，也是本节与下一节的衔接点。</p>
+        <div class="tw">
+          <table>
+            <thead><tr><th class="c">营养级</th><th class="c">相对能量</th><th>说明</th></tr></thead>
+            <tbody>
+              <tr><td class="c">第一（生产者）</td><td class="c">1000</td><td>固定的太阳能总量</td></tr>
+              <tr><td class="c">第二（初级消费者）</td><td class="c">100</td><td>按 10% 传递效率估算</td></tr>
+              <tr><td class="c">第三（次级消费者）</td><td class="c">10</td><td>—</td></tr>
+              <tr><td class="c">第四（三级消费者）</td><td class="c">1</td><td>—</td></tr>
+              <tr><td class="c">第五（四级消费者）</td><td class="c">0.1</td><td>能量已难以维持一个种群</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>由此可得一条重要规律：<strong>营养级的位置越高，该营养级的生物种类、个体数量和所含能量就越少；少到一定程度，便无法再支撑下一个营养级。</strong>因此一个生态系统的营养级不会很多，<strong>一般不超过 5 个</strong>。</p>
+        <div class="box ext">
+          <span class="lbl">拓展 · 规律之外的两点补充</span>
+          <p><strong>①“营养级越高数量越少”有例外。</strong>0.1 hm² 森林中，200 株树即可养活 15 万只以昆虫为主的植食动物（折合每株数百只），此时第二营养级的个体数远多于第一营养级（数量金字塔倒置），但<strong>能量</strong>仍逐级递减。<br>
+          <strong>②“不超过 5 个”是统计规律，不是铁律。</strong>海洋某些食物链可达 5—6 级，但顶级捕食者数量极少、能量占比极低，生态系统的“承载力”已接近极限。这也解释了为什么顶级捕食者最易濒危。</p>
+        </div>
+        <div class="box ext">
+          <span class="lbl">拓展 · 科学家怎样“测量”营养级</span>
+          <p>野外很难长时间观察动物吃什么，于是有了<strong>稳定同位素技术</strong>：生物体内 <sup>15</sup>N 与 <sup>14</sup>N 的比值（δ<sup>15</sup>N）会随营养级升高而<strong>逐级富集</strong>，平均每升高一个营养级约增加 <strong>3～4‰</strong>。测定动物组织的 δ<sup>15</sup>N，再与生产者（基线）比较，即可估算其营养级：<br>
+          <strong>营养级 ≈ （δ<sup>15</sup>N<sub>消费者</sub> − δ<sup>15</sup>N<sub>生产者</sub>）÷ 3.4‰ + 1</strong><br>
+          这样，“它是第几营养级”就从“看它吃什么”变成了“读它体内的化学指纹”，广泛用于海洋动物食性、古人类食谱与生态修复评估。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 07 ================= -->
+  <section id="s7">
+    <div class="sec-head">
+      <div class="sec-num">07</div>
+      <div>
+        <h2>生物富集：沿食物链的“浓度放大”</h2>
+        <p class="sec-sub">核心概念五 · 物质不消失，只会转移并浓缩</p>
+      </div>
+    </div>
+    <div class="sec-body">
+      <div class="card">
+        <h3>概念建立</h3>
+        <div class="box def">
+          <span class="lbl">核心概念 · 生物富集（bio-concentration）</span>
+          <p>又称生物浓缩。生物体持续从环境中吸收某些元素或<strong>难以分解的化合物</strong>并在体内积累，使其浓度<strong>超过环境中的浓度</strong>，这一现象即生物富集。</p>
+        </div>
+        <p>注意定义中的因果链：<strong>环境浓度低 → 生物不断吸收 → 难以分解排出 → 体内浓度反超环境</strong>。缺了“难以分解/排出”这一环，富集就不会发生。</p>
+
+        <h3>发生条件：什么样的物质会富集？</h3>
+        <div class="tw">
+          <table>
+            <thead><tr><th style="width:150px">条件</th><th>含义</th><th>举例</th></tr></thead>
+            <tbody>
+              <tr><td><strong>难降解</strong></td><td>在生物体内外都难以被分解（化学性质稳定）</td><td>DDT、多氯联苯（PCB）、有机氯农药</td></tr>
+              <tr><td><strong>易积累</strong></td><td>排出极慢：有机汞溶于脂质，滞留于脂肪与神经组织；铅、镉与金属硫蛋白等结合，蓄积于骨、肾</td><td>甲基汞、铅、镉</td></tr>
+              <tr><td><strong>可传递</strong></td><td>能随食物链进入下一营养级</td><td>被吞食的鱼体中的汞</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>反例：CO₂、尿素、葡萄糖等易被代谢或排出，<strong>不会</strong>发生生物富集；能量也不是“富集”，而是<strong>逐级递减</strong>——这一点务必分清。</p>
+
+        <h3>三条吸收途径</h3>
+        <div class="tw">
+          <table>
+            <thead><tr><th style="width:150px">途径</th><th>方式</th><th>代表生物</th><th>是否经食物链</th></tr></thead>
+            <tbody>
+              <tr><td>体表直接吸收</td><td>通过体表从环境摄取</td><td>藻类植物、原生动物、多种微生物</td><td>否（直接摄取）</td></tr>
+              <tr><td>根系吸收</td><td>通过根从土壤/水体中吸收</td><td>高等植物</td><td>否（直接摄取）</td></tr>
+              <tr><td>食物吸收</td><td>通过取食从食物中吸收</td><td>大多数动物</td><td><strong>是</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="tb-note">其中前两种属于<strong>直接从环境摄取</strong>，后一种需<strong>通过食物链摄取</strong>；正是“食物吸收”这一环，使污染物得以沿食物链<strong>逐级浓缩</strong>。</p>
+
+        <h3>典型数据：汞的富集</h3>
+        <figure>
+          <svg viewBox="0 0 700 330" role="img" aria-label="汞沿食物链富集柱状示意图">
+            <rect width="700" height="330" fill="#fdfcf8"/>
+            <g font-family="PingFang SC,Microsoft YaHei,sans-serif">
+              <text x="46" y="30" font-size="12" fill="#6b7d70">体内汞浓度（mg/kg 鲜重）· “×”为相对海水的富集倍数 · 柱高示意，非等比</text>
+              <line x1="46" y1="250" x2="662" y2="250" stroke="#c9d4cb" stroke-width="1"/>
+              <g>
+                <rect x="70" y="216" width="96" height="34" rx="3" fill="#cfe2d6"/>
+                <text x="118" y="206" text-anchor="middle" font-size="11.5" fill="#3f5346">0.0001</text>
+                <text x="118" y="274" text-anchor="middle" font-size="12.5" fill="#16432f" font-weight="600">海水</text>
+              </g>
+              <g>
+                <rect x="210" y="172" width="96" height="78" rx="3" fill="#9dc3ab"/>
+                <text x="258" y="162" text-anchor="middle" font-size="11.5" fill="#3f5346">0.001～0.002</text>
+                <text x="258" y="274" text-anchor="middle" font-size="12.5" fill="#16432f" font-weight="600">浮游生物</text>
+                <text x="258" y="204" text-anchor="middle" font-size="10" fill="#2c4d39">×10～20 倍</text>
+              </g>
+              <g>
+                <rect x="350" y="122" width="96" height="128" rx="3" fill="#5f9376"/>
+                <text x="398" y="112" text-anchor="middle" font-size="11.5" fill="#3f5346">0.2～0.5</text>
+                <text x="398" y="274" text-anchor="middle" font-size="12.5" fill="#16432f" font-weight="600">小鱼</text>
+                <text x="398" y="150" text-anchor="middle" font-size="10" fill="#eaf3ec">×2 000～5 000</text>
+              </g>
+              <g>
+                <rect x="490" y="72" width="96" height="178" rx="3" fill="#1f5c42"/>
+                <text x="538" y="62" text-anchor="middle" font-size="11.5" fill="#3f5346">1～5</text>
+                <text x="538" y="274" text-anchor="middle" font-size="12.5" fill="#16432f" font-weight="600">大鱼</text>
+                <text x="538" y="104" text-anchor="middle" font-size="10" fill="#dbe9df">×1 万～5 万</text>
+              </g>
+              <g stroke="#8a968c" stroke-width="1" fill="none">
+                <path d="M612,232 L612,96" stroke-dasharray="3 3"/>
+                <path d="M608,104 L612,94 L616,104" fill="#8a968c" stroke="none"/>
+              </g>
+              <text transform="translate(650,240) rotate(-90)" font-size="10.5" fill="#6b7d70">营养级升高，浓度升高</text>
+              <text x="46" y="312" font-size="10.5" fill="#8a968c">数据为某海域实测结果整理（示意），柱高非等比</text>
+            </g>
+          </svg>
+          <figcaption>图 2　汞沿食物链的富集（据某海域实测数据整理）</figcaption>
+        </figure>
+
+        <h3>富集系数：把“倍数”算清楚</h3>
+        <p>富集系数（BCF）＝ 生物体内某物质浓度 ÷ 环境中该物质浓度。以上图数据为例：</p>
+        <div class="tw">
+          <table>
+            <thead><tr><th>生物</th><th class="c">体内汞浓度（mg/kg）</th><th class="c">相对海水（0.0001）的富集倍数</th></tr></thead>
+            <tbody>
+              <tr><td>浮游生物</td><td class="c">0.001～0.002</td><td class="c">10～20</td></tr>
+              <tr><td>小鱼</td><td class="c">0.2～0.5</td><td class="c">2 000～5 000</td></tr>
+              <tr><td>大鱼</td><td class="c">1～5</td><td class="c">10 000～50 000</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>从海水到大鱼，浓度放大了<strong>一万到五万倍</strong>。这就是“看似干净的水里，鱼却吃不得”的原因。</p>
+
+        <h3>规律与危害</h3>
+        <ul class="clean">
+          <li><strong>规律：</strong>随着食物链的延长和营养级的增加，这些物质<strong>逐级积累和浓缩</strong>，高位营养级生物体内浓度<strong>高于</strong>低位营养级。</li>
+          <li><strong>危害：</strong>对处于<strong>高位营养级</strong>的生物危害更严重，包括人。其中甲基汞造成的<strong>脑损伤不可逆</strong>，迄今尚无有效疗法。</li>
+          <li><strong>典型事件：</strong>日本水俣病（甲基汞中毒）、DDT 导致白头海雕卵壳变薄而濒危。</li>
+        </ul>
+
+        <h3>生物富集 vs 生物放大：两个容易混淆的词</h3>
+        <div class="tw">
+          <table>
+            <thead><tr><th style="width:130px">比较项</th><th>生物富集（bio-concentration）</th><th>生物放大（bio-magnification）</th></tr></thead>
+            <tbody>
+              <tr><td>侧重点</td><td>个体从<strong>环境</strong>中吸收，使体内浓度高于环境</td><td>物质沿<strong>食物链</strong>逐级传递，浓度逐级升高</td></tr>
+              <tr><td>参照对象</td><td>与<strong>环境浓度</strong>比较</td><td>与<strong>上一营养级</strong>比较</td></tr>
+              <tr><td>关系</td><td colspan="2">二者是同一过程的不同侧面：富集是“起点”，放大是“沿链累积的结果”。通常把二者统称为<strong>生物富集</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="box ext">
+          <span class="lbl">拓展 · 为什么营养级越高，富集越严重？</span>
+          <p>四个原因叠加：<strong>①摄入量大</strong>（一生要吃大量猎物，污染物“总量”不断叠加）；<strong>②排出少</strong>（难降解、脂溶性，难以随代谢废物排出）；<strong>③寿命长</strong>（积累时间更久）；<strong>④传递效率高</strong>（污染物在每一级的传递比例远高于能量，大部分随生物量被下一级摄食，而能量只传递 10%～20%）。<br>
+          由此可推出一个重要推论：<strong>能量沿食物链递减，污染物沿食物链递增</strong>——两者方向相反，这是判断营养级高低的“双重证据”。</p>
+        </div>
+        <div class="box tip">
+          <span class="lbl">应用 · 用污染物反推营养级</span>
+          <p>题目给出若干生物体内某重金属浓度，<strong>浓度越低，营养级越低</strong>；浓度相近者可能处于<strong>同一营养级</strong>。这是构建食物网最常用的方法之一（见第 09 节）。同时，污染物浓度还可用于<strong>环境监测</strong>：地衣、苔藓可作大气重金属污染的指示生物。</p>
+        </div>
+        <div class="box ext">
+          <span class="lbl">拓展 · 从水俣病到《水俣公约》</span>
+          <p>1956 年，日本水俣湾出现大量“怪病”：患者手足麻木、视野缩小、言语困难，重者死亡，甚至有胎儿出生即患脑瘫。后经查明，工厂排放的<strong>无机汞</strong>在海底被微生物转化为<strong>甲基汞</strong>，经“浮游生物→小鱼→大鱼→人”逐级富集，最终使人中毒。这就是震惊世界的<strong>水俣病</strong>。<br>
+          这一事件直接推动了 2013 年《关于汞的水俣公约》的签署，全球共同限制汞的开采、使用与排放。<strong>生物富集不只是一道生物题，它关乎环境治理与公共健康。</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 08 ================= -->
+  <section id="s8">
+    <div class="sec-head">
+      <div class="sec-num">08</div>
+      <div>
+        <h2>生态金字塔：数量关系的图形表达</h2>
+        <p class="sec-sub">核心概念六 · 三种金字塔，三种“能倒”与“不能倒”</p>
+      </div>
+    </div>
+    <div class="sec-body">
+      <div class="card">
+        <h3>概念建立</h3>
+        <div class="box def">
+          <span class="lbl">核心概念 · 生态金字塔（ecological pyramid）</span>
+          <p>把各营养级有机体的<strong>生物量、个体数量或能量</strong>，按营养级<strong>由低到高</strong>排列成图，即生态金字塔。常见三种：<strong>生物量金字塔、数量金字塔、能量金字塔</strong>。</p>
+        </div>
+        <p>三种金字塔的“原料”不同，结论的可靠性也不同：</p>
+
+        <div class="svg-grid two">
+          <figure>
+            <svg viewBox="0 0 360 200" role="img" aria-label="正金字塔形生物量金字塔">
+              <rect width="360" height="200" fill="#fdfcf8"/>
+              <g font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="11.5">
+                <polygon points="20,175 215,175 190,135 45,135" fill="#1f5c42"/>
+                <polygon points="45,135 190,135 165,100 70,100" fill="#559070"/>
+                <polygon points="70,100 165,100 142,68 93,68" fill="#8ab196"/>
+                <polygon points="93,68 142,68 128,42 107,42" fill="#bcd4c2"/>
+                <g fill="#3f5346">
+                  <text x="228" y="160">生产者 809</text>
+                  <text x="228" y="122">初级消费者 37</text>
+                  <text x="228" y="88">次级消费者 11</text>
+                  <text x="228" y="60">三级消费者 1.5</text>
+                </g>
+              </g>
+            </svg>
+            <figcaption>A. 正金字塔（陆地、浅水）· 单位 g/m²</figcaption>
+          </figure>
+          <figure>
+            <svg viewBox="0 0 360 200" role="img" aria-label="倒金字塔形生物量金字塔">
+              <rect width="360" height="200" fill="#fdfcf8"/>
+              <g font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="11.5">
+                <polygon points="20,62 215,62 178,112 57,112" fill="#8ab196"/>
+                <polygon points="57,112 178,112 150,172 85,172" fill="#1f5c42"/>
+                <g fill="#3f5346">
+                  <text x="228" y="92">浮游和底栖动物 21</text>
+                  <text x="228" y="150">浮游植物 4</text>
+                </g>
+              </g>
+            </svg>
+            <figcaption>B. 倒金字塔（湖泊、开阔海洋）· 单位 g/m²</figcaption>
+          </figure>
+          <figure>
+            <svg viewBox="0 0 360 200" role="img" aria-label="倒置的数量金字塔">
+              <rect width="360" height="200" fill="#fdfcf8"/>
+              <g font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="11.5">
+                <polygon points="20,62 215,62 178,112 57,112" fill="#bcd4c2"/>
+                <polygon points="57,112 178,112 150,172 85,172" fill="#1f5c42"/>
+                <g fill="#3f5346">
+                  <text x="228" y="92">植食动物 15 万只</text>
+                  <text x="228" y="150">树木 200 株</text>
+                </g>
+              </g>
+            </svg>
+            <figcaption>C. 数量金字塔倒置（夏季温带森林，每 0.1 hm²）</figcaption>
+          </figure>
+          <figure>
+            <svg viewBox="0 0 360 200" role="img" aria-label="能量金字塔">
+              <rect width="360" height="200" fill="#fdfcf8"/>
+              <g font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="11.5">
+                <polygon points="20,175 215,175 190,135 45,135" fill="#7a5318"/>
+                <polygon points="45,135 190,135 165,100 70,100" fill="#a8762a"/>
+                <polygon points="70,100 165,100 142,68 93,68" fill="#c9a96e"/>
+                <polygon points="93,68 142,68 128,42 107,42" fill="#d9bf92"/>
+                <g fill="#4a3413">
+                  <text x="228" y="160">1000 kJ</text>
+                  <text x="228" y="122">100 kJ</text>
+                  <text x="228" y="88">10 kJ</text>
+                  <text x="228" y="60">1 kJ</text>
+                </g>
+              </g>
+            </svg>
+            <figcaption>D. 能量金字塔（永不倒置）· 单位 kJ/(m²·a)</figcaption>
+          </figure>
+        </div>
+
+        <h3>逐一突破</h3>
+        <h4>（1）生物量金字塔</h4>
+        <div class="box def">
+          <span class="lbl">概念 · 生物量</span>
+          <p>某一特定时刻，单位面积（或体积）内<strong>实际存在</strong>的有机物总量，含生物体内储存的食物；以鲜重或干重计，通常用<strong>干重</strong>。</p>
+        </div>
+        <ul class="clean">
+          <li><strong>陆地与浅水：</strong>下宽上窄的<strong>正金字塔</strong>（图 A：809 → 37 → 11 → 1.5 g/m²）。</li>
+          <li><strong>湖泊与开阔海洋：</strong>下窄上宽的<strong>倒金字塔</strong>（图 B：浮游植物 4 g/m²，浮游和底栖动物 21 g/m²）。</li>
+        </ul>
+        <p><strong>倒置的原因（必背）：</strong>这两类生态系统的生产者主要是<strong>单细胞藻类</strong>，个体小、繁殖快、含纤维素少、世代周期短，<strong>只能积累较少的有机物</strong>，但可以被浮游动物<strong>整个吞食和消化</strong>，从而<strong>迅速转化为下一营养级的生物量</strong>。</p>
+        <div class="box tip">
+          <span class="lbl">理解关键：现存量 ≠ 生产量</span>
+          <p>生物量是“<strong>某一时刻的库存</strong>”，不是“一段时间内的产量”。浮游植物像一家<strong>周转极快的工厂</strong>：仓库里存货很少（现存量低），但每天产量巨大，且产品一出厂就被“客户”（浮游动物）提走。因此，<strong>库存少不代表供能少</strong>。用生态学术语说，浮游植物的 <strong>P/B 比（生产量/生物量）很高</strong>。</p>
+        </div>
+
+        <h4>（2）数量金字塔</h4>
+        <p>各营养级的生物<strong>个体数量</strong>也往往呈正金字塔形。但当<strong>生产者数量少而个体非常巨大</strong>时，会呈倒金字塔形。典型例子：夏季温带森林，每 0.1 hm² 中树木约 <strong>200 株</strong>，而以昆虫为主的植食动物却有 <strong>15 万只</strong>之多，折合每株树对应数百只昆虫。</p>
+        <div class="box warn">
+          <span class="lbl">注意</span>
+          <p>数量金字塔的“个体数”受<strong>体型大小</strong>干扰极大，因此它<strong>不能</strong>用来比较不同生态系统的能量关系，可靠性最低。一只大象与一棵草的“1 个个体”在能量上毫无可比性。</p>
+        </div>
+
+        <h4>（3）能量金字塔</h4>
+        <p>以各营养级<strong>同化的能量</strong>为指标绘制，<strong>永远是下宽上窄的正金字塔</strong>。原因是能量流动具有<strong>单向流动、逐级递减</strong>的特点：每一营养级的能量都有相当一部分通过呼吸作用以热能形式散失，还有一部分未被利用、一部分流向分解者，只有 10%～20% 流入下一营养级。</p>
+        <div class="box ext">
+          <span class="lbl">拓展 · 能量金字塔为什么“永不倒”</span>
+          <p>从热力学看，能量在每一次传递中必然有耗散（第二定律），营养级之间的传递效率不可能达到 100%；因此<strong>高营养级的能量必然少于低营养级</strong>。这是<strong>自然规律</strong>，不受物种体型、数量、季节的影响。所以：<strong>能量金字塔是最可靠、最能反映营养级关系的图形</strong>；若题目给出“能量金字塔倒置”，一定是错误表述。</p>
+        </div>
+
+        <h3>三种金字塔对比（一张表记牢）</h3>
+        <div class="tw">
+          <table>
+            <thead><tr><th style="width:112px">比较项</th><th>生物量金字塔</th><th>数量金字塔</th><th>能量金字塔</th></tr></thead>
+            <tbody>
+              <tr><td>依据指标</td><td>生物量（干重，g/m²）</td><td>个体数量（个）</td><td>同化能量（kJ/(m²·a)）</td></tr>
+              <tr><td>能否倒置</td><td><strong>能</strong>（海洋、湖泊）</td><td><strong>能</strong>（树—昆虫）</td><td><strong>不能</strong></td></tr>
+              <tr><td>倒置原因</td><td>生产者个体小、繁殖快、周转率高，现存量低但生产力高</td><td>生产者个体巨大、数量少，可养活大量小型消费者</td><td>能量单向流动、逐级递减</td></tr>
+              <tr><td>可靠性</td><td>中等</td><td>最低（受体型影响大）</td><td><strong>最高</strong></td></tr>
+              <tr><td>常见命题</td><td>“海洋生物量金字塔为何倒置”</td><td>“大树与昆虫的数量关系”</td><td>“哪种金字塔不会倒置”</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="box tip">
+          <span class="lbl">关于分解者</span>
+          <p>绘制生物量金字塔时，分解者通常<strong>单独标注在金字塔侧旁</strong>，而不占其中某一层。原因很明确：分解者<strong>不占营养级</strong>，无法归入第一、二、三……级的序列；但它的生物量又是生态系统生物量的一部分，故以旁注单列。因此规范答法是：<strong>构成金字塔的层级不含分解者，其生物量另行统计</strong>。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 09 ================= -->
+  <section id="s9">
+    <div class="sec-head">
+      <div class="sec-num">09</div>
+      <div>
+        <h2>方法建模</h2>
+        <p class="sec-sub">把“会背”变成“会做”</p>
+      </div>
+    </div>
+    <div class="sec-body">
+      <div class="card">
+        <h3>模型一：依据能量（或生物量）构建食物链</h3>
+        <p><strong>原理：</strong>能量沿食物链逐级递减，相邻营养级传递效率约为 <strong>10%～20%</strong>。</p>
+        <ol class="steps">
+          <li>把各生物的能量（或生物量）<strong>由大到小排序</strong>；</li>
+          <li>数值<strong>最大</strong>者为生产者（第一营养级）；</li>
+          <li>相邻两级数值比约为 <strong>5～10 倍</strong>（20%～10% 效率）；若两者数值相差<strong>不到 2 倍</strong>，很可能处于<strong>同一营养级</strong>；</li>
+          <li>依此连成链或网。</li>
+        </ol>
+        <div class="tw">
+          <table>
+            <thead><tr><th>生物</th><th class="c">甲</th><th class="c">乙</th><th class="c">丙</th><th class="c">丁</th></tr></thead>
+            <tbody>
+              <tr><td>能量（相对值）</td><td class="c">15.9</td><td class="c">870.7</td><td class="c">2.0</td><td class="c">141.0</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>推理：</strong>乙（870.7）最大 → 生产者；丁（141.0）约为乙的 1/6 → 第二营养级；甲（15.9）约为丁的 1/9 → 第三营养级；丙（2.0）约为甲的 1/8 → 第四营养级。食物链为 <strong>乙→丁→甲→丙</strong>。</p>
+
+        <h3>模型二：依据有害物质浓度构建食物链</h3>
+        <p><strong>原理：</strong>生物富集使营养级越高，污染物浓度越高。</p>
+        <ol class="steps">
+          <li>把浓度<strong>由小到大</strong>排序；</li>
+          <li>浓度<strong>最低</strong>者为生产者；</li>
+          <li>浓度<strong>相近</strong>者可能同处一个营养级；</li>
+          <li>浓度每升高约 <strong>5～10 倍</strong>，大致对应升高一个营养级。</li>
+        </ol>
+        <div class="tw">
+          <table>
+            <thead><tr><th>生物</th><th class="c">A</th><th class="c">B</th><th class="c">C</th><th class="c">D</th><th class="c">E</th></tr></thead>
+            <tbody>
+              <tr><td>有机汞浓度（ppm）</td><td class="c">0.057</td><td class="c">7</td><td class="c">0.51</td><td class="c">68</td><td class="c">0.39</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>推理：</strong>A（0.057）最低 → 生产者；C（0.51）与 E（0.39）接近 → 第二营养级（两个物种）；B（7）→ 第三营养级；D（68）→ 第四营养级。可构建食物网：A→C→B→D，A→E→B→D。</p>
+
+        <h3>模型三：依据“捕食压力指数”等复合指标</h3>
+        <p>某些题目给出<strong>捕食压力指数</strong>：数值越大，说明被捕食得越厉害，通常营养级<strong>越低</strong>。这类题往往同时给出能量与污染物浓度，需要<strong>三证据交叉验证</strong>：先各自排序，再取交集。</p>
+
+        <h3>模型四：依据种群数量变化曲线</h3>
+        <p><strong>原理：</strong>捕食者与被捕食者的数量变化存在<strong>滞后</strong>关系——“先增加、先减少”的是被捕食者；“后增加、后减少”的是捕食者。</p>
+        <div class="box tip">
+          <span class="lbl">读图口诀</span>
+          <p><strong>“先升先降被捕食，后升后降是捕食；峰值高低定先后，曲线交叉看因果。”</strong>若三条曲线依次错峰，则食物链为“先者→中者→后者”。</p>
+        </div>
+
+        <h3>数食物链的标准流程</h3>
+        <ol class="steps">
+          <li><strong>锁定起点：</strong>只从生产者出发，不从中间生物出发。</li>
+          <li><strong>逐条“走到底”：</strong>沿箭头走，每走到一个“没有下一步”的终点，记 1 条。</li>
+          <li><strong>分叉必分支：</strong>遇到一个节点有多条出边，就要分别走完每一条。</li>
+          <li><strong>回头核验：</strong>把写出的链按起点分组，检查是否有重复或遗漏。</li>
+        </ol>
+        <div class="box warn">
+          <span class="lbl">易错提醒</span>
+          <p>① 只数“主线”而漏掉分叉；② 把同一条链的不同片段当成两条；③ 从消费者开始数，导致漏链；④ 把“竞争关系”误当成食物链的一环。建议<strong>用笔在图上逐条描画</strong>，描过的边可重复使用，但每条路径只计一次。</p>
+        </div>
+
+        <h3>答题模板：三类高频简答</h3>
+        <div class="tw">
+          <table>
+            <thead><tr><th style="width:210px">设问</th><th>答题要点（按点给分）</th></tr></thead>
+            <tbody>
+              <tr><td>为什么食物网越复杂，生态系统越稳定？</td><td>营养结构越复杂 → 生物种类多、食物联系交错 → 某生物减少时其位置可被其他生物替代 → 抵抗外界干扰的能力强</td></tr>
+              <tr><td>为什么营养级一般不超过 5 个？</td><td>能量沿食物链逐级递减（传递效率 10%～20%）→ 营养级越高能量越少 → 不足以维持下一个营养级</td></tr>
+              <tr><td>为什么高位营养级生物受害更严重？</td><td>有害物质难分解、难排出 → 沿食物链逐级积累（生物富集）→ 高位营养级摄入量大、积累时间长 → 浓度最高、危害最重</td></tr>
+              <tr><td>为什么陆地以腐食食物链为主？</td><td>植物体含纤维素、木质素多，多数不能被直接取食 → 有机物大部分随遗体、落叶进入土壤 → 被腐食动物和微生物利用</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 10 ================= -->
+  <section id="s10">
+    <div class="sec-head">
+      <div class="sec-num">10</div>
+      <div>
+        <h2>易错辨析</h2>
+        <p class="sec-sub">每条都配“为什么”，看懂就不再错</p>
+      </div>
+    </div>
+    <div class="sec-body">
+      <div class="card">
+        <div class="judge">
+          <div class="row"><div>1. 营养级是指食物链中的所有生物。</div><div class="mark f">✕</div><div class="why">营养级是“食物链上某一环节的全部生物”，不是整条链。</div></div>
+          <div class="row"><div>2. 同一种生物在同一个食物网中只能占一个营养级。</div><div class="mark f">✕</div><div class="why">杂食动物可同时占多个营养级，如鹰可占第三、四、五营养级。</div></div>
+          <div class="row"><div>3. 初级消费者属于第一营养级。</div><div class="mark f">✕</div><div class="why">第一营养级是生产者；初级消费者是第二营养级。第 n 营养级对应（n−1）级消费者。</div></div>
+          <div class="row"><div>4. 食物链中营养级越高，生物个体数量一定越少。</div><div class="mark f">✕</div><div class="why">0.1 hm² 的 200 株树可养活 15 万只植食性昆虫，第二营养级个体数可多于第一营养级，数量金字塔可倒置；“越少”只是一般规律。</div></div>
+          <div class="row"><div>5. 能量金字塔可能出现倒置。</div><div class="mark f">✕</div><div class="why">能量单向流动、逐级递减，能量金字塔永远是正立的；可能倒置的只有生物量金字塔和数量金字塔。</div></div>
+          <div class="row"><div>6. 生物量金字塔在海洋生态系统中可呈倒金字塔形。</div><div class="mark t">✓</div><div class="why">浮游植物现存量低但周转快、生产力高，浮游动物生物量可大于浮游植物。</div></div>
+          <div class="row"><div>7. 分解者属于食物链的最后一个营养级。</div><div class="mark f">✕</div><div class="why">分解者不参与捕食食物链，不占营养级；它通过腐生途径获取能量。</div></div>
+          <div class="row"><div>8. 生物富集会使能量在生物体内逐级增加。</div><div class="mark f">✕</div><div class="why">富集的是难降解物质，不是能量；能量恰好逐级递减。二者方向相反。</div></div>
+          <div class="row"><div>9. 食物网越复杂，生态系统的抵抗力稳定性越强。</div><div class="mark t">✓</div><div class="why">替代途径多，抗干扰能力强；但恢复力稳定性往往较弱。</div></div>
+          <div class="row"><div>10. 某生物减少，其天敌的数量一定随之减少。</div><div class="mark f">✕</div><div class="why">天敌可能转向其他猎物；若替代食物充足，其数量未必下降。</div></div>
+          <div class="row"><div>11. 食物链的箭头表示能量流动的方向。</div><div class="mark t">✓</div><div class="why">箭头由被捕食者指向捕食者，表示能量传递方向；物质沿食物链的传递方向与此一致，但物质在生物群落与无机环境之间是循环的，故不宜简单说“箭头表示物质流动方向”。</div></div>
+          <div class="row"><div>12. 营养结构就是生态系统的结构。</div><div class="mark f">✕</div><div class="why">生态系统的结构包括组成成分和营养结构，营养结构只是其中一部分。</div></div>
+        </div>
+        <div class="box tip">
+          <span class="lbl">复习建议</span>
+          <p>把这 12 条做成“错题卡”，每天读 1 分钟。高考选择题的干扰项，大多就是从这些地方“改一个字”造出来的。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 11 ================= -->
+  <section id="s11">
+    <div class="sec-head">
+      <div class="sec-num">11</div>
+      <div>
+        <h2>本节小结与自测</h2>
+        <p class="sec-sub">合上书，用 5 分钟检验自己</p>
+      </div>
+    </div>
+    <div class="sec-body">
+      <div class="card">
+        <h3>一页纸知识清单</h3>
+        <div class="sum-grid">
+          <div class="sum-card"><h4><i>1</i>营养结构</h4><p>食物链 + 食物网；以食物营养为纽带；是物质循环和能量流动的<strong>主要途径</strong>。</p><p>结构 = 组成成分 + 营养结构。</p></div>
+          <div class="sum-card"><h4><i>2</i>食物链</h4><p>单向营养关系；起点为生产者（捕食链）；箭头指向捕食者。</p><p>陆地以<strong>腐食链</strong>为主，海洋以<strong>捕食链</strong>为主。</p></div>
+          <div class="sum-card"><h4><i>3</i>食物网</h4><p>多条食物链交错；越复杂 → 抵抗干扰能力越强。</p><p>热带雨林最稳定，苔原最脆弱。</p></div>
+          <div class="sum-card"><h4><i>4</i>营养级</h4><p>某一环节上<strong>全部生物</strong>的总和；生产者第一级。</p><p>营养级 = 消费者级别 + 1；一般不超过 5 级。</p></div>
+          <div class="sum-card"><h4><i>5</i>生物富集</h4><p>难降解物质沿食物链逐级浓缩，营养级越高浓度越高。</p><p>与能量递减方向<strong>相反</strong>。</p></div>
+          <div class="sum-card"><h4><i>6</i>生态金字塔</h4><p>生物量、数量金字塔可倒置；<strong>能量金字塔永不倒置</strong>。</p><p>倒置根源：现存量 ≠ 生产量；个体数 ≠ 能量。</p></div>
+        </div>
+
+        <h3>必背 8 句话（考前 3 分钟速览）</h3>
+        <ul class="clean">
+          <li>营养结构是物质循环和能量流动的<strong>主要途径</strong>。</li>
+          <li>食物链的箭头由<strong>被捕食者指向捕食者</strong>，不可逆。</li>
+          <li>陆地与浅水以<strong>腐食食物链</strong>为主，海洋以<strong>捕食食物链</strong>为主。</li>
+          <li>营养级是<strong>位置</strong>，同种生物可占多个营养级。</li>
+          <li>食物网越复杂，<strong>抵抗力稳定性</strong>越强。</li>
+          <li>营养级一般不超过 5 个，根源是<strong>能量逐级递减</strong>。</li>
+          <li>生物富集：<strong>营养级越高，污染物浓度越高</strong>；能量则相反。</li>
+          <li>三种金字塔中，只有<strong>能量金字塔</strong>永远不会倒置。</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>即时自测（5 题）</h3>
+        <p style="font-size:14px;color:var(--muted)">点击选项立即判定，答错会显示解析。建议先全部作答，再回看错题。</p>
+        <div class="quiz" id="quiz">
+          <div class="q-item" data-a="1">
+            <div class="qh"><span>01</span>下列关于营养级的叙述，正确的是（　　）</div>
+            <button class="opt" data-i="0">A. 营养级越高，生物个体数量一定越少</button>
+            <button class="opt" data-i="1">B. 同一种生物在不同食物链中可能占不同营养级</button>
+            <button class="opt" data-i="2">C. 初级消费者属于第一营养级</button>
+            <button class="opt" data-i="3">D. 分解者属于最高营养级</button>
+            <div class="fb">解析：B 正确。杂食动物捕食植物时为第二营养级，捕食动物时可为第三营养级及以上。A 有例外（树—昆虫）；C 初级消费者是第二营养级；D 分解者不占营养级。</div>
+          </div>
+          <div class="q-item" data-a="2">
+            <div class="qh"><span>02</span>在“草→蚜虫→瓢虫→食虫鸟”这条食物链中，瓢虫属于（　　）</div>
+            <button class="opt" data-i="0">A. 第一营养级、初级消费者</button>
+            <button class="opt" data-i="1">B. 第二营养级、次级消费者</button>
+            <button class="opt" data-i="2">C. 第三营养级、次级消费者</button>
+            <button class="opt" data-i="3">D. 第三营养级、三级消费者</button>
+            <div class="fb">解析：C 正确。草（1）→蚜虫（2）→瓢虫（3）→食虫鸟（4）。瓢虫是第三营养级，也是次级消费者（第 n 营养级对应 n−1 级消费者）。</div>
+          </div>
+          <div class="q-item" data-a="1">
+            <div class="qh"><span>03</span>下列生态金字塔中，有可能出现倒置的是（　　）</div>
+            <button class="opt" data-i="0">A. 能量金字塔</button>
+            <button class="opt" data-i="1">B. 生物量金字塔和数量金字塔</button>
+            <button class="opt" data-i="2">C. 只有数量金字塔</button>
+            <button class="opt" data-i="3">D. 三者都可能倒置</button>
+            <div class="fb">解析：B 正确。海洋中浮游植物现存量小于浮游动物，生物量金字塔倒置；森林中树木数量少于昆虫，数量金字塔倒置。能量金字塔因能量逐级递减，永不倒置。</div>
+          </div>
+          <div class="q-item" data-a="3">
+            <div class="qh"><span>04</span>某水域中甲、乙、丙三种生物体内某农药浓度分别为 0.005、0.04、0.5 mg/kg。据此判断，营养级最高的是（　　）</div>
+            <button class="opt" data-i="0">A. 甲</button>
+            <button class="opt" data-i="1">B. 乙</button>
+            <button class="opt" data-i="2">C. 甲和乙</button>
+            <button class="opt" data-i="3">D. 丙</button>
+            <div class="fb">解析：D 正确。农药难以分解排出，沿食物链富集，浓度越高营养级越高。丙的浓度最高，故营养级最高。</div>
+          </div>
+          <div class="q-item" data-a="0">
+            <div class="qh"><span>05</span>某草原的食物网因人为开垦而变得简单。与开垦前相比，该生态系统（　　）</div>
+            <button class="opt" data-i="0">A. 抵抗力稳定性下降</button>
+            <button class="opt" data-i="1">B. 抵抗力稳定性上升</button>
+            <button class="opt" data-i="2">C. 恢复力稳定性下降</button>
+            <button class="opt" data-i="3">D. 营养结构更复杂</button>
+            <div class="fb">解析：A 正确。食物网变简单，生物种类减少，某生物消失后缺少替代途径，抵抗外界干扰的能力下降，即抵抗力稳定性下降。</div>
+          </div>
+          <div class="quiz-bar">
+            <span id="score">已答 0 / 5</span>
+            <button class="btn ghost" id="reset">重新作答</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>课后延伸：把知识用出去</h3>
+        <ol class="steps">
+          <li><strong>画一张图：</strong>以你家乡的农田或公园为例，尝试画出 6～8 种生物构成的食物网，标出各生物的营养级，并找出其中的杂食动物。</li>
+          <li><strong>做一次调查：</strong>查阅某种淡水鱼体内汞含量的报道，计算其相对水体浓度的富集倍数，并解释为什么孕妇被建议少吃大型肉食性鱼类。</li>
+          <li><strong>写一段论证：</strong>“食物网越复杂越稳定”是否意味着“物种越多越好”？请结合外来物种入侵的实例，写出你的辩证分析（提示：稳定性还包括恢复力稳定性）。</li>
+        </ol>
+        <div class="box ext">
+          <span class="lbl">下一节预告</span>
+          <p>营养结构搭建好了“通道”，接下来要追问：能量沿这条通道流动时，<strong>每一级究竟损失了多少？为什么传递效率只有 10%～20%？</strong>——这就是“生态系统的能量流动”。本节的计算模型，将在那里派上大用场。</p>
+        </div>
+      </div>
+
+      <footer>
+        <span>高中生物学「生态系统」专题讲义 · © 2026 Benjiamin · 独立编写，图示自绘，未使用他人图文与习题 · 仅限非商业教学使用 · 本文件包含AI生成内容 · <a href="https://github.com/wallace275/ecosystem-trophic-structure" target="_blank" rel="noopener">项目主页</a></span>
+      </footer>
+    </div>
+  </section>
+
+  </main>
+</div>
+
+<button id="top" title="回到顶部">↑</button>
+
+<script>
+// 阅读进度 + 目录高亮
+const bar = document.getElementById('progress');
+const topBtn = document.getElementById('top');
+const links = [...document.querySelectorAll('nav.toc a')];
+const secs = links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+let ticking = false;
+function onScroll(){
+  if(ticking) return;
+  ticking = true;
+  requestAnimationFrame(()=>{
+    const h = document.documentElement;
+    const max = h.scrollHeight - h.clientHeight;
+    bar.style.width = (max > 0 ? (h.scrollTop / max) * 100 : 0) + '%';
+    topBtn.classList.toggle('show', h.scrollTop > 600);
+    // 当前章节
+    const y = h.scrollTop + 160;
+    let cur = secs[0];
+    for(const s of secs){ if(s.offsetTop <= y) cur = s; }
+    links.forEach(l=>l.classList.toggle('active', l.getAttribute('href') === '#' + cur.id));
+    ticking = false;
+  });
+}
+document.addEventListener('scroll', onScroll, {passive:true});
+window.addEventListener('resize', onScroll);
+onScroll();
+topBtn.addEventListener('click', ()=>window.scrollTo({top:0,behavior:'smooth'}));
+
+// 自测
+const quiz = document.getElementById('quiz');
+const scoreEl = document.getElementById('score');
+let answered = new Map();
+quiz.querySelectorAll('.q-item').forEach((item, qi)=>{
+  const ans = parseInt(item.dataset.a,10);
+  const fb = item.querySelector('.fb');
+  item.querySelectorAll('.opt').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      if(answered.has(qi)) return;
+      const i = parseInt(btn.dataset.i,10);
+      answered.set(qi, i === ans);
+      item.querySelectorAll('.opt').forEach(b=>{
+        const k = parseInt(b.dataset.i,10);
+        if(k === ans) b.classList.add('ok');
+        else if(k === i) b.classList.add('no');
+      });
+      fb.classList.add('show');
+      const right = [...answered.values()].filter(Boolean).length;
+      scoreEl.textContent = `已答 ${answered.size} / 5 · 正确 ${right} 题`;
+    });
+  });
+});
+document.getElementById('reset').addEventListener('click', ()=>{
+  answered.clear();
+  quiz.querySelectorAll('.opt').forEach(b=>b.classList.remove('ok','no'));
+  quiz.querySelectorAll('.fb').forEach(f=>f.classList.remove('show'));
+  scoreEl.textContent = '已答 0 / 5';
+  window.scrollTo({top: document.getElementById('quiz').offsetTop - 80, behavior:'smooth'});
+});
+
+// 打印时自动展开全部答案
+window.addEventListener('beforeprint', ()=>{
+  document.querySelectorAll('details').forEach(d=>{
+    if(!d.open){ d.dataset.reopen = '1'; d.open = true; }
+  });
+});
+window.addEventListener('afterprint', ()=>{
+  document.querySelectorAll('details[data-reopen]').forEach(d=>{
+    d.open = false; delete d.dataset.reopen;
+  });
+});
+</script>
+</body>
+</html>
